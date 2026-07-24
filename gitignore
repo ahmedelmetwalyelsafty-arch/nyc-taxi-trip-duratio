@@ -1,0 +1,15 @@
+# Full dataset - too large for git, and not yours to redistribute
+split/
+*.csv.zip
+
+# The real full-size trained model - too large / regenerate locally instead
+model_full.joblib
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/

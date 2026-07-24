@@ -1,0 +1,18 @@
+train/ val
+
+Loading train from: split/train.csv
+Loading val   from: split/val.csv
+filter_training_outliers: removed 2963/1000000 rows (0.30%) flagged as data errors
+
+=== Performance ===
+[train] log-space   RMSE=0.4154  R2=0.6969
+[train] seconds     RMSE=  363.85  MAE= 226.12  R2=0.6922
+[  val] log-space   RMSE=0.4724  R2=0.6514
+[  val] seconds     RMSE= 9081.74  MAE= 369.56  R2=0.0039
+
+
+test
+
+=== Evaluation ===
+log-space   RMSE=0.4654  R2=0.6581
+seconds     RMSE= 5064.47  MAE= 345.57  R2=0.0120
